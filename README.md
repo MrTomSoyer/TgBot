@@ -7,4 +7,3 @@
   - DB_PORT 
   - DB_NAME 
 - Перед запуском ***main.py*** заполнить свой ***telegram token*** в этом же файле
-- Имя бота в тг: @LearnEng2025_bot
